@@ -5,6 +5,17 @@ Phase 4에서 전원이 실습하고, 아래 4개 시나리오별로 기록합�
 
 > 실습 브랜치: `sandbox/amend-demo`, `sandbox/reset-demo`, `sandbox/revert-demo`, `sandbox/stash-demo` (모두 `main`에서 분기, **`main`에 머지·push 하지 않음**)
 
+## 팀원 · 시나리오 작성 분담
+
+| 시나리오 | 팀원 | GitHub |
+| -------- | ---- | ------ |
+| 1 — `commit --amend` | 팀원1 | [@mulloc1](https://github.com/mulloc1) |
+| 2 — `reset --soft` | 팀원2 | [@Wattamelon](https://github.com/Wattamelon) |
+| 3 — `revert` | 팀원3 | [@yejibaek12](https://github.com/yejibaek12) |
+| 4 — `stash` / `pop` | 팀원1 | [@mulloc1](https://github.com/mulloc1) |
+
+> 각 시나리오 마지막 **작성자** 표는 아래와 동일한 형식으로 통일합니다.
+
 ---
 
 ## 시나리오 1 — 커밋 메시지 수정 (`git commit --amend`)
@@ -56,7 +67,11 @@ a41d7a2 feat: add word_count to text utils
 
 ### 작성자
 
-팀원1 (@mulloc1)
+| 항목 | 값 |
+| ---- | -- |
+| **팀원** | 팀원1 |
+| **GitHub** | [@mulloc1](https://github.com/mulloc1) |
+| **담당 시나리오** | 1 (`commit --amend`), 4 (`stash` / `pop`) |
 
 ---
 
@@ -123,7 +138,11 @@ A  .sandbox-reset.txt
 
 ### 작성자
 
-팀원2 (seongon Moon)
+| 항목 | 값 |
+| ---- | -- |
+| **팀원** | 팀원2 |
+| **GitHub** | [@Wattamelon](https://github.com/Wattamelon) |
+| **담당 시나리오** | 2 (`reset --soft HEAD~1`) |
 
 ---
 
@@ -179,7 +198,11 @@ a41d7a2 feat: add word_count to text utils
 
 ### 작성자
 
-팀원3 (@yejibaek)
+| 항목 | 값 |
+| ---- | -- |
+| **팀원** | 팀원3 |
+| **GitHub** | [@yejibaek12](https://github.com/yejibaek12) |
+| **담당 시나리오** | 3 (`revert <hash>`) |
 
 ---
 
@@ -239,7 +262,11 @@ git status -s
 
 ### 작성자
 
-팀원1 (@mulloc1)
+| 항목 | 값 |
+| ---- | -- |
+| **팀원** | 팀원1 |
+| **GitHub** | [@mulloc1](https://github.com/mulloc1) |
+| **담당 시나리오** | 1 (`commit --amend`), 4 (`stash` / `pop`) |
 
 ---
 
